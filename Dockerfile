@@ -15,14 +15,15 @@ RUN \
   echo "**** install liles-backend code ****" && \
   mkdir -p /app && \
   curl -o \
-    /tmp/liles.tar.gz -L \
-    "https://github.com/thatsthat/liles-backend/archive/refs/heads/main.tar.gz" && \
+    /tmp/guardia.tar.gz -L \
+    "https://github.com/thatsthat/guardia/archive/refs/heads/main.tar.gz" && \
   tar xf \
-    /tmp/liles.tar.gz -C \
+    /tmp/guardia.tar.gz -C \
     /app/ \
     --strip-components 1 && \ 
   cd /app && \
   npm install && \
+  npm run build && \
   echo "**** cleanup ****" && \
   rm -rf \
     $HOME/.cache \

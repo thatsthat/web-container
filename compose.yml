@@ -1,10 +1,10 @@
 ---
 services:
   liles:
-    image: liles:latest
+    image: guardia:latest
     volumes:
       - /dev/net/tun:/dev/net/tun
-      - liles-ts:/var/lib/tailscale
+      - guardia-ts:/var/lib/tailscale
     cap_add:
       - NET_ADMIN
       - NET_RAW
@@ -16,4 +16,4 @@ services:
       - TZ=Etc/UTC
     restart: unless-stopped
 volumes:
-  liles-ts:
+  guardia-ts:
